@@ -1,14 +1,12 @@
-# createElement Class - Wiki Page
+## createElement Class
 
-## Introduction
+The `createElement` class is a fundamental component of the PynamicUI library that enables dynamic creation and management of virtual elements. These virtual elements are seamlessly translated into corresponding tkinter widgets, forming the building blocks of user interfaces. With `createElement`, developers can define and manipulate UI components using a declarative syntax similar to HTML elements, simplifying the process of UI design and interaction.
 
-The `createElement` class is a fundamental component of the PynamicUI library, responsible for dynamically creating and managing virtual elements that form the building blocks of user interfaces. With `createElement`, developers can define and manipulate UI components using a declarative syntax similar to HTML elements. These virtual elements are seamlessly translated into corresponding tkinter widgets through CustomTkinter, allowing for the efficient rendering of interactive and responsive user interfaces.
+### Class Overview
 
-## Class Overview
+The `createElement` class provides various functionalities for UI element creation and management:
 
-The `createElement` class provides a wide range of functionalities for UI element creation and management:
-
-1. **Element Creation:** The class enables the creation of virtual elements with various properties, including tags, names, properties, children, placements, visibility, hooks, and styles.
+1. **Element Creation:** The class enables the creation of virtual elements with different properties, such as tags, names, properties, children, placements, visibility, hooks, and styles.
 
 2. **Element Rendering:** Virtual elements are efficiently rendered as tkinter widgets within the application window, allowing the UI to be visually displayed to users.
 
@@ -20,11 +18,11 @@ The `createElement` class provides a wide range of functionalities for UI elemen
 
 6. **Styling and Style Updates:** The class supports the application of styles to elements, allowing developers to define and manage styles efficiently.
 
-## Methods and Functionality
+### Methods and Functionality
 
-1. `__init__(self, dom, tag, name=None, props=None, children=None, place=None, visible=True, hooks=None, style=None)`: Constructor method that initializes the `createElement` class. It sets up the virtual element with provided properties and configurations.
+1. `__init__(self, parent, tag, name=None, props=None, children=None, place=None, visible=True, hooks=None, style=None)`: Constructor method that initializes the `createElement` class. It sets up the virtual element with provided properties and configurations.
 
-2. `render(self, parent)`: Renders the virtual element as a tkinter widget within the parent element.
+2. `render(self)`: Renders the virtual element as a tkinter widget within the parent element.
 
 3. `unmount(self)`: Unmounts the element and its children, removing them from the UI hierarchy.
 
@@ -40,8 +38,33 @@ The `createElement` class provides a wide range of functionalities for UI elemen
 
 9. `setStyle(self, style)`: Applies a new style to the element, updating its appearance.
 
-10. `updateStyle(self)`: Updates the element's style, applying the relevant changes to the associated tkinter widget.
+10. `place(self, geometry)`: Sets the placement options for the element.
 
-## Conclusion
+11. `updateStyle(self)`: Updates the element's style, applying the relevant changes to the associated tkinter widget.
 
-The `createElement` class is a crucial part of the PynamicUI library, providing developers with the tools and functionalities needed to create dynamic and responsive user interfaces in Python desktop applications. By seamlessly bridging the virtual elements with tkinter widgets through CustomTkinter, `createElement` simplifies the process of UI design and interaction. Its support for hooks, state management, styling, and element rendering allows developers to build elegant and engaging user interfaces with ease and efficiency.
+12. `appendChild(self, child)`: Appends a child element to the current element's children list.
+
+### Example Usage
+
+```python
+import customtkinter as tk
+
+# Sample code demonstrating dynamic list creation
+dom = createDom()
+
+# Parent container
+container = createElement(dom, "Frame", place={"relx": 0, "rely": 0, "relwidth": 1, "relheight": 1})
+
+# Dynamic list items (using a loop to create multiple items)
+num_items = 5
+for i in range(num_items):
+    item = createElement(container, "Button", props={"text": f"Item {i+1}"})
+    item.place({"relx":0, "rely":(i / num_items), "relwidth":1, "relheight": (1 / num_items)})
+
+# Render the virtual DOM
+dom.render()
+```
+
+In this example, the `createElement` class is used to create a dynamic list of buttons. The buttons are placed within a parent container, and the `place()` method is used to position each button relative to the container. By adjusting the `relx`, `rely`, `relwidth`, and `relheight` parameters, you can easily control the layout of the buttons within the parent container.
+
+By using the `createElement` class and its associated methods, developers can efficiently build and manage dynamic and responsive user interfaces in Python desktop applications. The class's support for hooks, state management, styling, and element rendering allows for the creation of elegant and interactive UIs with ease and efficiency. For further details and usage examples, refer to the [PynamicUI Wiki](https://github.com/zacharie410/PynamicUI/wiki).
