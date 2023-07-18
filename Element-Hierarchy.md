@@ -40,6 +40,30 @@ The element hierarchy is essential for various operations in PynamicUI, such as 
 
 The parent-child relationship also facilitates conditional rendering, where elements can be shown or hidden based on certain conditions. When a parent element's visibility is toggled, all its children will also be affected accordingly.
 
+## Avoid Changing Parent During Rendering
+
+While the parent-child relationship is an essential aspect of the element hierarchy in PynamicUI, it is not recommended to attempt to change the parent of an element during the rendering process. Modifying the parent-child relationship dynamically while rendering can lead to unexpected behavior and unnecessary slowdown in the application.
+
+### The Issue with Altering Hierarchy Live
+
+Changing the parent of an element dynamically during rendering can create issues with layout and widget management. Widgets that are already rendered and associated with a specific parent may not be repositioned correctly when their parent is changed. This can result in overlapping or misaligned elements, leading to a cluttered and confusing user interface.
+
+Moreover, altering the hierarchy live can cause unnecessary re-renders and updates of the affected elements, impacting the performance of the application. Frequent changes to the element hierarchy can trigger multiple rendering cycles, leading to inefficiencies and reduced responsiveness.
+
+### A Recommended Approach: Using Place with PynamicUI
+
+To achieve dynamic layout and positioning of elements, it is better to utilize the `place` method provided by PynamicUI. The `place` method allows you to precisely control the position and size of elements within their parent containers. By setting relative coordinates and dimensions, you can create flexible and responsive layouts.
+
+### Utilizing Separate Containers
+
+Another recommended approach is to use separate containers to organize elements with different parent-child relationships. By grouping related elements within dedicated containers, you can maintain a clear and well-structured element hierarchy. This approach simplifies element management and enhances code readability.
+
+### Design Approach Considerations
+
+Instead of trying to alter the parent-child relationship during rendering, consider carefully planning the design of your user interface beforehand. Organize your elements logically and use appropriate containers to group related elements. This proactive design approach will lead to a more maintainable and efficient UI implementation.
+
+By adhering to these recommendations and utilizing the provided tools like the `place` method and separate containers, you can create dynamic and responsive user interfaces in PynamicUI without introducing unnecessary complexity or performance bottlenecks.
+
 ## Conclusion
 
 Understanding the parent-child relationship and element hierarchy is fundamental to working effectively with PynamicUI. The hierarchical structure allows for efficient management and rendering of UI components. It enables developers to create complex and dynamic user interfaces with ease while maintaining a clear and organized code structure. By leveraging the parent-child relationships, PynamicUI empowers developers to build interactive and responsive applications with a declarative and intuitive syntax.
