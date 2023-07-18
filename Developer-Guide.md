@@ -209,38 +209,3 @@ Now you have a complete example of creating a dynamic user interface using Pynam
 ### Conclusion
 
 Congratulations! You have successfully learned how to create dynamic user interfaces using PynamicUI. You can now build complex and interactive applications with ease by leveraging the power of virtual DOM and dynamic component creation. Explore the documentation for more advanced features and customization options. Happy coding!
-
-# PynamicUI: An In-Depth Look
-
-## Introduction
-
-PynamicUI is a Python library that simplifies the process of creating dynamic user interfaces for desktop applications. It takes inspiration from popular web development frameworks like React, the styling capabilities of CSS, and the structure of HTML. The library also utilizes CustomTkinter as a widget library to ensure cross-compatibility and seamless integration with Tkinter, one of the standard GUI frameworks in Python.
-
-## Inspirations from React
-
-React is a widely-used JavaScript library for building user interfaces, known for its component-based architecture and the concept of a virtual DOM. PynamicUI borrows the idea of components and implements a similar virtual DOM approach to efficiently update and render UI elements when their state changes. Components in PynamicUI are classes that represent different parts of the user interface, and they can be dynamically created and updated.
-
-React's unidirectional data flow principle is also reflected in PynamicUI, where changes to the application's state trigger re-rendering of the virtual DOM and subsequently update the user interface. This helps in maintaining a clear separation of concerns and facilitates the building of complex UIs with ease.
-
-## Inspirations from CSS and HTML
-
-Styling in PynamicUI takes inspiration from CSS. Styles are defined using dictionaries containing key-value pairs for attributes such as font, color, padding, etc. The StylesheetConstructor class allows for dynamic creation and management of styles, offering a similar experience to working with CSS.
-
-PynamicUI's createElement function is reminiscent of HTML, where you can create elements like Buttons, Labels, Frames, etc., and define their properties and styles in a familiar HTML-like syntax. This makes it intuitive for developers with experience in web development to transition into creating desktop applications with PynamicUI.
-
-## Use of CustomTkinter
-
-CustomTkinter is a widget library developed for PynamicUI that sits on top of the standard Tkinter library. It extends the functionality of Tkinter and introduces additional features required to implement the dynamic nature of PynamicUI.
-
-By using CustomTkinter, PynamicUI ensures cross-compatibility and maintains the robustness of the Tkinter framework. CustomTkinter is well-maintained and designed to seamlessly integrate with PynamicUI, providing developers with a stable and consistent experience when building GUI applications.
-
-## Facilitating Application Development
-
-PynamicUI is a facilitator that aims to simplify the process of creating Python GUI desktop applications. By taking inspiration from popular web development frameworks and adopting familiar concepts from CSS and HTML, PynamicUI reduces the learning curve for developers. Its component-based architecture and virtual DOM approach make it easy to build interactive and responsive user interfaces.
-
-The library does not aim to introduce overly complex or fancy features; instead, it focuses on making the development workflow more accessible and efficient. PynamicUI streamlines the UI creation process, allowing developers to focus on the core logic of their applications without worrying about the intricacies of GUI design.
-
-## Conclusion
-
-In conclusion, PynamicUI is a powerful yet straightforward library that empowers Python developers to create dynamic user interfaces for desktop applications. Taking inspiration from React, CSS, and HTML, PynamicUI offers a familiar development experience while leveraging CustomTkinter for cross-compatibility and reliable integration with Tkinter. By serving as a facilitator, PynamicUI aims to make GUI desktop application development in Python easier, faster, and more enjoyable for developers of all levels of experience.
-
