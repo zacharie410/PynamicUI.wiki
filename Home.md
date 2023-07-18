@@ -4,8 +4,6 @@ PynamicUI is a lightweight Python library that provides a dynamic user interface
 
 ## Wiki
 
-### [PynamicUI Wiki](https://github.com/zacharie410/PynamicUI/wiki)
-
 Welcome to the PynamicUI wiki, where you can find comprehensive documentation and guides to help you make the most out of this powerful UI library.
 
 - [About](https://github.com/zacharie410/PynamicUI/wiki/About): Learn more about PynamicUI, its features, and its benefits.
