@@ -1,4 +1,4 @@
-### Welcome to the PynamicUI Wiki!
+# PynamicUI Wiki!
 
 This wiki serves as a comprehensive guide to PynamicUI, a lightweight Python library designed to simplify the process of creating dynamic user interfaces for desktop applications. PynamicUI brings the power of virtual DOM, component-based architecture, and CSS-inspired styling to Python, providing an intuitive and efficient way to build interactive and responsive user interfaces.
 
