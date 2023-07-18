@@ -52,8 +52,7 @@ button = createElement(dom,
     place={"relwidth": 0.5, "relheight": 0.2, "rely": 0.3}
 )
 
-# Add the button to the virtual DOM
-dom.addElement(button)
+dom.render()
 ```
 
 ## 3. Using Nested Styles
