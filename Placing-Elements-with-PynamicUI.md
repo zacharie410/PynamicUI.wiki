@@ -1,4 +1,4 @@
-# Using Place with PynamicUI
+# Placing Elements with PynamicUI
 
 PynamicUI utilizes the `.place()` method, a robust geometry manager, to determine the precise location of widgets on the screen. This manager organizes widgets by placing them in specific positions within the parent widget. The `.place()` method offers various options to customize the placement of widgets, providing flexibility and control over the layout of the user interface.
 
