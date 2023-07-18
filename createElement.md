@@ -47,9 +47,10 @@ The `createElement` class provides various functionalities for UI element creati
 ### Example Usage
 
 ```python
-import customtkinter as tk
-
 # Sample code demonstrating dynamic list creation
+# (Please note that this is a simplified example for demonstration purposes)
+from pynamicui import createDom, createElement
+
 dom = createDom()
 
 # Parent container
