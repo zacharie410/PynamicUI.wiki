@@ -6,7 +6,14 @@ Welcome to the PynamicUI Wiki, where you can find comprehensive documentation an
 
 ### [PynamicUI Repository](https://github.com/zacharie410/PynamicUI)
 ### [PynamicUI PyPi](https://pypi.org/project/pynamicui/)
-`pip install pynamicui`
+
+## Installation
+
+PynamicUI requires the `CustomTkinter` library. To install PynamicUI and its dependencies, you can use `pip`:
+
+```bash
+pip install pynamicui
+```
 
 ### [About PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/about)
 
