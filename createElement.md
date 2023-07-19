@@ -46,6 +46,8 @@ The `createElement` class provides various functionalities for UI element creati
 
 12. `setParent(self, parent)`: Appends the element to the parent element's children list and sets the element's parent.
 
+13. `destroy(self)`: Destroys the element and all its children.
+
 ### Example Usage
 
 ```python
