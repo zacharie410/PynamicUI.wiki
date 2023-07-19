@@ -30,6 +30,10 @@ Learn about `createStylesheet` and how to utilize CSS-like styles to enhance the
 
 Find out how to access the root window and customize its properties using the capabilities provided by CustomTkinter.
 
+### [Elements in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Elements-in-PynamicUI)
+
+In this documentation, we'll explore each of the available elements and how to use them effectively in your applications.
+
 ### [Element Hierarchy](https://github.com/zacharie410/PynamicUI/wiki/Element-Hierarchy)
 
 Understand the relationship between parent and child elements and how they are stored in pairs within the virtual DOM.
