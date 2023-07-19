@@ -4,6 +4,10 @@
 
 Welcome to the PynamicUI Wiki, where you can find comprehensive documentation and guides for PynamicUI, a lightweight Python library that provides a dynamic user interface (UI) framework for creating interactive and responsive applications. PynamicUI simplifies the process of building user interfaces by abstracting away the complexities of working directly with a UI toolkit like Tkinter.
 
+### [PynamicUI Repository](https://github.com/zacharie410/PynamicUI)
+### [PynamicUI PyPi](https://pypi.org/project/pynamicui/)
+`pip install pynamicui`
+
 ### [About PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/about)
 
 Learn more about the PynamicUI library, its features, and how it can help you build powerful and modern user interfaces for your Python applications.
