@@ -696,6 +696,29 @@ state | "normal" (standard) or "disabled" (not clickable, darker color)
 command | function will be called when the dropdown is clicked manually
 dynamic_resizing | enable/disable automatic resizing when text is too big to fit: True (standard), False
 
+#### Code Example
+```python
+from pynamicui import createDom, createElement
+import customtkinter
+
+def on_segment_selected(value):
+    print(f"Selected segment: {value}")
+
+dom = createDom()
+
+# Create a SegmentedButton element
+segmented_button = createElement(dom, "SegmentedButton", props={
+    "values": ["Option 1", "Option 2", "Option 3"],
+    "variable": customtkinter.StringVar(),  # You can use a unique variable name
+    "command": on_segment_selected
+})
+
+# Place the SegmentedButton element
+segmented_button.place({"relx":0.1, "rely":0.1, "relwidth":0.8, "relheight":0.2})
+
+# Render the virtual DOM
+dom.render()
+```
 
 ## [Slider](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkSlider)
 
@@ -722,6 +745,32 @@ button_hover_color | hover color, tuple: (light_color, dark_color) or single col
 orientation | "horizontal" (standard) or "vertical"
 state | "normal" or "disabled" (not clickable)
 hover | bool, enable/disable hover effect, default is True
+
+#### Code Example
+```python
+from pynamicui import createDom, createElement
+import customtkinter
+
+def on_slider_change(value):
+    print(f"Slider value: {value}")
+
+dom = createDom()
+
+# Create a Slider element
+slider = createElement(dom, "Slider", props={
+    "from_": 0,  # Minimum value
+    "to": 100,   # Maximum value
+    "variable": customtkinter.IntVar(),  # You can use a unique variable name
+    "command": on_slider_change
+})
+
+# Place the Slider element
+slider.place({"relx":0.1, "rely":0.1, "relwidth":0.8, "relheight":0.1})
+
+# Render the virtual DOM
+dom.render()
+
+```
 
 ## [Switch](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkSwitch)
 
@@ -754,6 +803,29 @@ onvalue | string or int for variable in checked state
 offvalue | string or int for variable in unchecked state
 state | "normal" (standard) or "disabled" (not clickable)
 
+#### Code Example
+```python
+from pynamicui import createDom, createElement
+import customtkinter
+
+def on_switch_toggle():
+    print("Switch toggled")
+
+dom = createDom()
+
+# Create a Switch element
+switch = createElement(dom, "Switch", props={
+    "variable": customtkinter.BooleanVar(),  # You can use a unique variable name
+    "command": on_switch_toggle
+})
+
+# Place the Switch element
+switch.place({"relx":0.4, "rely":0.1, "relwidth":0.2, "relheight":0.1})
+
+# Render the virtual DOM
+dom.render()
+
+```
 
 ## [Textbox](https://github.com/TomSchimansky/CustomTkinter/wiki/CTkTextbox)
 
@@ -783,3 +855,32 @@ and the following arguments of the tkinter.Text class:
 
 `"autoseparators", "cursor", "exportselection", "insertborderwidth", "insertofftime", "insertontime", "insertwidth", "maxundo", "padx", "pady", "selectborderwidth", "spacing1", "spacing2", "spacing3", "state", "tabs", "takefocus", "undo", "xscrollcommand", "yscrollcommand"`
 
+Code Example:
+```python
+from pynamicui import createDom, createElement
+
+dom = createDom()
+
+# Create a Textbox element
+textbox = createElement(dom, "Textbox", props={
+    "font": ("Arial", 12),
+    "wrap": "word"  # Word wrap the text
+})
+
+# Place the Textbox element
+textbox.place({
+    "relx": 0.1,
+    "rely": 0.1,
+    "relwidth": 0.8,
+    "relheight": 0.6
+})
+
+def mounted(_, element, didMount):
+    textbox.widget.insert("0.0", "new text to insert")  # insert at line 0 character 0
+    textbox.widget.configure(state="disabled")  # configure textbox to be read-only
+
+textbox.useEffect([""], hook=mounted)
+
+# Render the virtual DOM
+dom.render()
+```
