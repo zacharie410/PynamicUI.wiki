@@ -4,10 +4,12 @@
 
 Welcome to the PynamicUI Wiki, where you can find comprehensive documentation and guides for PynamicUI, a lightweight Python library that provides a dynamic user interface (UI) framework for creating interactive and responsive applications. PynamicUI simplifies the process of building user interfaces by abstracting away the complexities of working directly with a UI toolkit like Tkinter.
 
-## About
+### [About PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/about)
 
 Learn more about the PynamicUI library, its features, and how it can help you build powerful and modern user interfaces for your Python applications.
 
+# Documentation
+## Classes
 ## [createDom](https://github.com/zacharie410/PynamicUI/wiki/createDom)
 
 Explore the `createDom` class, which forms the foundation of PynamicUI and allows you to create and manage the virtual DOM for your UI components.
@@ -19,7 +21,7 @@ Discover how to create UI elements using the `createElement` class and how to de
 ## [createStylesheet](https://github.com/zacharie410/PynamicUI/wiki/createStylesheet)
 
 Learn about `createStylesheet` and how to utilize CSS-like styles to enhance the visual appearance of your UI components.
-
+## Guides
 ## [Editing Root Window Properties in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Editing-Root-Window-Properties)
 
 Find out how to access the root window and customize its properties using the capabilities provided by CustomTkinter.
@@ -60,4 +62,4 @@ Understand the `place` method in PynamicUI and how to determine the location and
 
 Learn about PynamicUI's state management system and how to track variables and update the UI using `dom.useState`.
 
-We hope you find these resources helpful in your journey to create dynamic, interactive, and visually appealing user interfaces with PynamicUI. Happy coding!
+----
