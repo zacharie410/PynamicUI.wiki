@@ -36,7 +36,7 @@ The `createDom` class is responsible for the following key functionalities:
 
 6. `nav(self, url)`: Navigates to the specified URL route, showing the associated UI element while hiding the previously displayed one.
 
-7. `addElement(self, element)`: Adds a UI element to the `elements` list, making it part of the user interface.
+7. `appendChild(self, element)`: Adds a UI element to the `children` list, making it part of the user interface.
 
 8. `getState(self, attr)`: Retrieves the value of a state attribute from the `states` dictionary.
 
