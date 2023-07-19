@@ -855,7 +855,7 @@ and the following arguments of the tkinter.Text class:
 
 `"autoseparators", "cursor", "exportselection", "insertborderwidth", "insertofftime", "insertontime", "insertwidth", "maxundo", "padx", "pady", "selectborderwidth", "spacing1", "spacing2", "spacing3", "state", "tabs", "takefocus", "undo", "xscrollcommand", "yscrollcommand"`
 
-Code Example:
+#### Code Example:
 ```python
 from pynamicui import createDom, createElement
 
