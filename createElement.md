@@ -44,6 +44,8 @@ The `createElement` class provides various functionalities for UI element creati
 
 12. `appendChild(self, child)`: Appends a child element to the current element's children list.
 
+12. `setParent(self, parent)`: Appends the element to the parent element's children list and sets the element's parent.
+
 ### Example Usage
 
 ```python
