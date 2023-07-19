@@ -2,6 +2,8 @@
 
 In this example, we will create a simple counter application using PynamicUI's state management feature. PynamicUI is a Python library that provides a dynamic user interface (UI) framework for building interactive and responsive applications.
 
+![](https://github.com/zacharie410/PynamicUI/blob/main/examples/screenshots/counterapp.png?raw=true)
+
 ## Prerequisites
 
 Before you start, make sure you have installed PynamicUI. If you haven't already installed it, you can do so using the following command:
