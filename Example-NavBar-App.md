@@ -2,6 +2,8 @@
 
 The `NavBarApp` demonstrates how to build a navigation bar with buttons to switch between different pages in a PynamicUI application. It utilizes the built-in DOM routing functionality to handle page navigation.
 
+![](https://github.com/zacharie410/PynamicUI/blob/main/examples/screenshots/navbarapp.png?raw=true)
+
 ## Step 1: Import required modules
 
 ```python
