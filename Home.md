@@ -1,33 +1,63 @@
-# PynamicUI
+# Welcome to the PynamicUI Wiki
 
-PynamicUI is a lightweight Python library that provides a dynamic user interface (UI) framework for creating interactive and responsive applications. It simplifies the process of building user interfaces by abstracting away the complexities of working directly with a UI toolkit like Tkinter. With PynamicUI, you can create dynamic web-like UIs using a declarative syntax, making it easy to define and manage the UI components and their interactions.
+## Home
 
-## Wiki
+Welcome to the PynamicUI Wiki, where you can find comprehensive documentation and guides for PynamicUI, a lightweight Python library that provides a dynamic user interface (UI) framework for creating interactive and responsive applications. PynamicUI simplifies the process of building user interfaces by abstracting away the complexities of working directly with a UI toolkit like Tkinter.
 
-Welcome to the PynamicUI wiki, where you can find comprehensive documentation and guides to help you make the most out of this powerful UI library.
+## About
 
-- [About](https://github.com/zacharie410/PynamicUI/wiki/About): Learn more about PynamicUI, its features, and its benefits.
+Learn more about the PynamicUI library, its features, and how it can help you build powerful and modern user interfaces for your Python applications.
 
-- [State Management and Hooks](https://github.com/zacharie410/PynamicUI/wiki/State-Management-and-Hooks): Understand how to manage the state of your application and utilize hooks for custom logic and side effects.
+## [createDom](https://github.com/zacharie410/PynamicUI/wiki/createDom)
 
-- [Styling with PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Styling-with-PynamicUI): Explore how to style your UI components using PynamicUI's styling capabilities.
+Explore the `createDom` class, which forms the foundation of PynamicUI and allows you to create and manage the virtual DOM for your UI components.
 
-- [Example Counter App](https://github.com/zacharie410/PynamicUI/wiki/Example-Counter-App): Dive into a practical example of building a counter application with PynamicUI.
+## [createElement](https://github.com/zacharie410/PynamicUI/wiki/createElement)
 
-- [Usage Examples](https://github.com/zacharie410/PynamicUI/wiki/Usage-Examples): Discover various usage examples to create dynamic and interactive user interfaces.
+Discover how to create UI elements using the `createElement` class and how to define their properties, styles, and event handlers.
 
-- [createDom](https://github.com/zacharie410/PynamicUI/wiki/createDom): Learn about the `createDom` class, which is the starting point for creating the virtual DOM.
+## [createStylesheet](https://github.com/zacharie410/PynamicUI/wiki/createStylesheet)
 
-- [createElement](https://github.com/zacharie410/PynamicUI/wiki/createElement): Explore the `createElement` class to create and manage virtual elements that form the building blocks of the UI.
+Learn about `createStylesheet` and how to utilize CSS-like styles to enhance the visual appearance of your UI components.
 
-- [createStylesheet](https://github.com/zacharie410/PynamicUI/wiki/createStylesheet): Find out how to define and manage styles using the `createStylesheet` class.
+## [Editing Root Window Properties in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Editing-Root-Window-Properties)
 
-## Example Scripts
+Find out how to access the root window and customize its properties using the capabilities provided by CustomTkinter.
 
-- [example.py](https://github.com/zacharie410/PynamicUI/blob/main/examples/example.py): A practical example script showcasing the usage of PynamicUI to build dynamic user interfaces.
+## [Element Hierarchy](https://github.com/zacharie410/PynamicUI/wiki/Element-Hierarchy)
 
-## Dependencies
+Understand the relationship between parent and child elements and how they are stored in pairs within the virtual DOM.
 
-- [CustomTkinter](https://github.com/TomSchimansky/CustomTkinter): PynamicUI relies on CustomTkinter, an enhanced version of Tkinter, to seamlessly translate virtual elements into corresponding tkinter widgets. Make sure to read the [CustomTkinter wiki](https://github.com/TomSchimansky/CustomTkinter/wiki) to better understand the various properties you can pass to elements.
+## [Event Handling in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Event-Handling)
 
-We hope this wiki helps you leverage the full potential of PynamicUI and enables you to create powerful and interactive Python desktop applications with ease. Happy coding!
+Learn how to handle various events such as button clicks, keypresses, and mouse movements using PynamicUI's event system.
+
+## [Example Calculator App](https://github.com/zacharie410/PynamicUI/wiki/Example-Calculator-App)
+
+Explore a step-by-step tutorial on how to build a simple calculator app using PynamicUI.
+
+## [Example Counter App](https://github.com/zacharie410/PynamicUI/wiki/Example-Counter-App)
+
+See a practical example of creating a counter app to learn more about PynamicUI's state management and hooks.
+
+## [Example Dynamic List](https://github.com/zacharie410/PynamicUI/wiki/Example-Dynamic-List)
+
+Discover how to create a dynamic list using PynamicUI's powerful `place` method for flexible and responsive UI elements.
+
+## [Example NavBar App](https://github.com/zacharie410/PynamicUI/wiki/Example-NavBar-App)
+
+Explore a tutorial on building a navigation bar with buttons to switch between different pages in your application.
+
+## [Padding and Margins with PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Padding-and-Margins)
+
+Learn how to use containers to abstract padding and margin effects for better control over the layout of your UI components.
+
+## [Placing Elements with PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Placing-Elements)
+
+Understand the `place` method in PynamicUI and how to determine the location and size of UI elements on the screen.
+
+## [State Management in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/State-Management)
+
+Learn about PynamicUI's state management system and how to track variables and update the UI using `dom.useState`.
+
+We hope you find these resources helpful in your journey to create dynamic, interactive, and visually appealing user interfaces with PynamicUI. Happy coding!
