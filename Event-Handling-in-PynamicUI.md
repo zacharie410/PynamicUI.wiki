@@ -42,6 +42,15 @@ We use the `useEffect` hook with the prop `[""]` to specify that we want to bind
 
 PynamicUI's event handling system can be used to manage various other events as well. Here are a few more examples:
 
+### Prop Changed Event
+```python
+# Create a button element
+button = createElement(dom, "Button", props={"text": "Double Click Me"})
+
+# attach a useEffect to the "text" prop
+button.useEffect(props=["text"], hook=lambda prop, element, value: print("Text prop changed to " + value))
+```
+
 ### Key Press Event
 
 ```python
