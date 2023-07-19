@@ -2,6 +2,8 @@
 
 In this tutorial, we will create a simple calculator app using PynamicUI, a lightweight Python library that provides a dynamic user interface (UI) framework. We will build a virtual DOM with UI elements, handle user input, and display the result of the calculations.
 
+![App](https://github.com/zacharie410/PynamicUI/blob/main/examples/screenshots/calculatorapp.png?raw=true)
+
 ## Prerequisites
 
 Before getting started, make sure you have Python and PynamicUI installed on your system. If you don't have PynamicUI installed, you can install it using pip:
