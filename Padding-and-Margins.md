@@ -1,12 +1,8 @@
 ## Padding and Margins with PynamicUI
 Abstracting padding and margins with containers is a useful technique in PynamicUI for achieving consistent and well-spaced user interfaces. By using containers, you can separate the layout logic from the individual elements and create a more maintainable and organized codebase. Here are examples demonstrating how to use containers to abstract padding and margins:
 
-**Padding with PynamicUI**
-
-# Introduction
-In PynamicUI, a Python library for dynamically creating user interfaces, you can easily apply padding to your elements. Padding allows you to create space between the content and the edges of the container. This wiki page demonstrates how to use padding with PynamicUI through a simple example of dynamic list creation.
-
 ## Example 1: Dynamic List Creation
+In PynamicUI, a Python library for dynamically creating user interfaces, you can easily apply padding to your elements. Padding allows you to create space between the content and the edges of the container. This wiki page section demonstrates how to use padding with PynamicUI through a simple example of dynamic list creation.
 
 In this example, we will create a dynamic list of buttons inside a parent container, applying padding to each button.
 
