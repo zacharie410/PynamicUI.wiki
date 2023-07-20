@@ -6,7 +6,7 @@ Abstracting padding and margins with containers is a useful technique in Pynamic
 # Introduction
 In PynamicUI, a Python library for dynamically creating user interfaces, you can easily apply padding to your elements. Padding allows you to create space between the content and the edges of the container. This wiki page demonstrates how to use padding with PynamicUI through a simple example of dynamic list creation.
 
-## Example1: Dynamic List Creation
+## Example 1: Dynamic List Creation
 
 In this example, we will create a dynamic list of buttons inside a parent container, applying padding to each button.
 
@@ -65,7 +65,7 @@ dom.render()
 
 PynamicUI makes it easy to create dynamic user interfaces in Python. By using stylesheets and the `createElement` function, you can easily apply padding to your elements, providing a clean and visually appealing layout for your GUI applications.
 
-Example 2: Using Containers for Padding
+# Example 2: Using Containers for Padding
 
 ```python
 from pynamicui import createDom, createElement
@@ -87,7 +87,7 @@ dom.render()
 
 In this example, we use two containers to create a parent-child relationship. The `container_with_padding` is the main container with padding, and the `child_container_with_padding` is nested inside it, also with padding. The `element_inside_child_container` is a button placed inside the nested container, which will automatically inherit the padding defined in its parent containers. This way, you can easily manage padding at different levels in the UI.
 
-Example 2: Using Containers for Margins
+# Example 3: Using Containers for Margins
 
 ```python
 from pynamicui import createDom, createElement
