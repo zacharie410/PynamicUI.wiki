@@ -73,6 +73,10 @@ Learn how to use containers to abstract padding and margin effects for better co
 
 Understand the `place` method in PynamicUI and how to determine the location and size of UI elements on the screen.
 
+### [Grid System in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Grid-System)
+
+Understand PynamicUI's robust custom grid system.
+
 ### [State Management in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/State-Management)
 
 Learn about PynamicUI's state management system and how to track variables and update the UI using `dom.useState`.
