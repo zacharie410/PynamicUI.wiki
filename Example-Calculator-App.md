@@ -17,7 +17,8 @@ pip install pynamicui
 First, import the necessary modules to create the virtual DOM and UI elements:
 
 ```python
-from pynamicui import createDom, createElement
+from pynamicui import createDom, createElement, createStylesheet
+
 ```
 
 ## Step 2: Create the CalculatorApp Class
@@ -28,39 +29,45 @@ Now, let's create a class called `CalculatorApp`, which will contain the logic f
 class CalculatorApp:
     def __init__(self, dom):
         self.dom = dom
-        self.current_value = ""  # Variable to store the current value entered by the user
+        self.currentValue = ""
 
-        # Create a label to display the current value
-        self.display_label = createElement(self.dom, "Label", props={"text": ""}, place={"relwidth": 1, "relheight": 0.2})
+        self.displayContainer = createElement(self.dom, "Frame", style="Container", place={"relwidth": 1, "relheight": 0.2})
+        self.buttonsContainer = createElement(self.dom, "Frame", style="Container", place={"relwidth": 1, "relheight": 0.8, "rely": 0.2})
 
-        # Create the buttons for numbers and operators
-        button_texts = [
+        self.buttonsContainer.setGrid(4, 5, [
             "7", "8", "9", "/",
             "4", "5", "6", "*",
-            "1", "2", "3", "-",
-            "0", ".", "=", "+"
-        ]
-        for i, text in enumerate(button_texts):
-            self.create_button(text, i // 4, i % 4)
+            "1", "2", "3", ".",
+            "0", "-", "+", "=",
+            "^", "(", ")", "=",
+        ])
 
-    def create_button(self, text, row, column):
-        createElement(self.dom, "Button", props={"text": text, "command": lambda: self.on_button_click(text)}, place={"relwidth": 0.25, "relheight": 0.2, "relx": 0.25 * column, "rely": 0.2 * row + 0.2})
+        self.displayLabel = createElement(self.displayContainer, "Label", style="Display", props={"text": ""}, place={"relwidth": 1, "relheight": 1})
 
-    def on_button_click(self, text):
+        for gridId in self.buttonsContainer.grid.keys():
+            self.createButton(gridId)
+
+    def createButton(self, gridId):
+        styleName = "CalculatorButton"
+        if gridId.isnumeric():
+            styleName = "CalculatorNumber"
+        elif gridId == "=":
+            styleName = "EvaluateButton"
+
+        createElement(self.buttonsContainer, "Button", style=styleName, props={"text": gridId, "command": lambda t=gridId: self.onButtonClick(t)}, id=gridId)
+
+    def onButtonClick(self, text):
         if text == "=":
             try:
-                # Evaluate the expression and display the result
-                result = eval(self.current_value)
-                self.display_label.setProp("text", str(result))
+                result = eval(self.currentValue)
+                self.displayLabel.setProp("text", str(result))
             except:
-                # Handle any errors in the expression
-                self.display_label.setProp("text", "Error")
+                self.displayLabel.setProp("text", "Error")
             finally:
-                self.current_value = ""
+                self.currentValue = ""
         else:
-            # Update the current value with the button clicked
-            self.current_value += text
-            self.display_label.setProp("text", self.current_value)
+            self.currentValue += text
+            self.displayLabel.setProp("text", self.currentValue)
 ```
 
 ## Step 3: Create the Virtual DOM and Render the App
@@ -68,17 +75,31 @@ class CalculatorApp:
 In the main section of your code, create the virtual DOM and render the CalculatorApp component:
 
 ```python
-# Create the virtual DOM
-dom = createDom()
 
-# Set the window size
-dom.setGeometry("400x500")
+if __name__ == "__main__":
+    # Create the virtual DOM
+    dom = createDom()
 
-# Render the CalculatorApp component
-calculator_app = CalculatorApp(dom)
+    # Create the stylesheet
+    stylesheet = createStylesheet()
+    stylesheet.addStyle("Container", {"padx": 0.05, "pady": 0.05})
+    stylesheet.addStyle("Display", {"padx": 0.2, "pady": 0.2, "font": ("Helvetica", 42)})
+    stylesheet.addStyle("CalculatorButton", {"padx": 0.1, "pady": 0.15, "font": ("Helvetica", 42, "bold"), "fg_color": "#2E4053"})
+    stylesheet.addNestedStyle("CalculatorButton", "CalculatorNumber", {"fg_color": "#34495E"})
+    stylesheet.addNestedStyle("CalculatorButton", "EvaluateButton", {"fg_color": "#1A5276"})
 
-# Render the virtual DOM
-dom.render()
+    # Set the stylesheet to the virtual DOM
+    dom.setStylesheet(stylesheet)
+
+    # Set the window title and size
+    dom.root.title("Calculator App")
+    dom.setGeometry("400x500")
+
+    # Create the CalculatorApp with the custom grid
+    calculator_app = CalculatorApp(dom)
+
+    # Render the virtual DOM
+    dom.render()
 ```
 
 ## Step 4: Run the Calculator App
