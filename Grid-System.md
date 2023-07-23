@@ -8,6 +8,13 @@ A grid in PynamicUI is defined as a 2D array of identifiers (ids). These ids are
 
 Each cell in the grid is uniquely identified by its id, and cells with the same id are considered as a single unit by the grid system. This allows the creation of layouts where some elements span multiple cells, creating a larger, composite cell.
 
+## Parent-Child Relationships in Grids
+The placement of child elements within a grid is entirely dependent on their parent element's grid layout. Each child element can only be placed within its immediate parent's grid - it cannot be placed directly within a grandparent or sibling element's grid.
+
+This parent-child relationship allows for the creation of complex, nested layouts. Each element can define its own grid layout, and each of its children can define further grid layouts, allowing for a high degree of layout customization and flexibility.
+
+The grid system in PynamicUI, with its usage of IDs and parent-child relationships, offers a robust and intuitive way to create dynamic, flexible layouts in your UI.
+
 ## Creating Grids
 
 To create a grid, you use the `setGrid` method of an element:
