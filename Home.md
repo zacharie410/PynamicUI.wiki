@@ -35,7 +35,7 @@ Learn about `createStylesheet` and how to utilize CSS-like styles to enhance the
 
 ### [createPageViewer](https://github.com/zacharie410/PynamicUI/wiki/createPageViewer)
 
-What is the `createPageViewer` and how do I use it?
+The `createPageViewer` provides an easy and efficient way to manage dynamic lists or grids of elements in your user interface.
 
 ## Guides
 ### [Editing Root Window Properties in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Editing-Root-Window-Properties)
