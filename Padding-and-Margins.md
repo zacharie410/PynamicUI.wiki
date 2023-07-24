@@ -1,6 +1,50 @@
 ## Padding and Margins with PynamicUI
 Abstracting padding and margins with containers is a useful technique in PynamicUI for achieving consistent and well-spaced user interfaces. By using containers, you can separate the layout logic from the individual elements and create a more maintainable and organized codebase. Here are examples demonstrating how to use containers to abstract padding and margins:
 
+# Margins in PynamicUI
+
+Margins in PynamicUI allow you to create extra space around an element. Unlike padding, which is the space inside an element, margins are the space outside an element. 
+
+The margin property is used to create space around elements, outside of any defined borders. With CSS, you have full control over the margins. There are properties for setting the margin for each side of an element (top, right, bottom, and left).
+
+In PynamicUI, margins are specified using the "marx" (for horizontal margins) and "mary" (for vertical margins) properties. 
+
+The "marx" and "mary" properties work similarly to the "padx" and "pady" properties but they define outside space. Another key difference is that they are calculated relative to the parent element's width, not the element's width. 
+
+This allows for more responsive designs, as the margin will change based on the size of the parent container. 
+
+Here is an example of how you can use "marx" and "mary" in your code:
+
+```python
+button = createElement(container, "Button", props={"text": "Click Me!"}, 
+                       style={"marx": 0.1, "mary": 0.05})
+```
+
+In this example, the button will have a horizontal margin that is 10% of its parent container's width and a vertical margin that is 5% of its parent container's width. 
+
+This means that there will be a space equal to 10% of the parent container's width on the left and right of the button and a space equal to 5% of the parent container's height above and below the button. The actual space will change if the size of the parent container changes, making the design more flexible and responsive. 
+
+You can use "marx" and "mary" in combination with other style properties to create complex layouts with precise control over the placement and spacing of elements.
+
+# Padding in PynamicUI
+
+Padding in PynamicUI is used to create space within an element. This is distinct from margins, which create space outside an element. Padding appears between the content of an element and its border, effectively increasing the size of the element.
+
+The padding property is used to generate space around an element's content, inside of any defined borders. With PynamicUI, you have full control over the padding. There are properties for setting the padding for both horizontal and vertical sides of an element.
+
+In PynamicUI, padding is specified using the "padx" (for horizontal padding) and "pady" (for vertical padding) properties. These properties define the padding space relative to the element's own width or height, making them responsive to the size of the element itself.
+
+Here is an example of how you can use "padx" and "pady" in your code:
+
+```python
+button = createElement(container, "Button", props={"text": "Click Me!"}, 
+                       style={"padx": 0.1, "pady": 0.05})
+```
+
+In this example, the button will have a horizontal padding that is 10% of its own width and a vertical padding that is 5% of its own height. This means there will be a space equal to 10% of the button's width on the left and right inside the button, and a space equal to 5% of the button's height above and below the button's text. The actual space will change if the size of the button changes, making the design more flexible and responsive.
+
+You can use "padx" and "pady" in combination with other style properties to create complex layouts with precise control over the placement and spacing of elements.
+
 ## Example 1: Dynamic List Creation
 In PynamicUI, a Python library for dynamically creating user interfaces, you can easily apply padding to your elements. Padding allows you to create space between the content and the edges of the container. This wiki page section demonstrates how to use padding with PynamicUI through a simple example of dynamic list creation.
 
