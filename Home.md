@@ -32,6 +32,11 @@ Discover how to create UI elements using the `createElement` class and how to de
 ### [createStylesheet](https://github.com/zacharie410/PynamicUI/wiki/createStylesheet)
 
 Learn about `createStylesheet` and how to utilize CSS-like styles to enhance the visual appearance of your UI components.
+
+### [createPageViewer](https://github.com/zacharie410/PynamicUI/wiki/createPageViewer)
+
+What is the `createPageViewer` and how do I use it?
+
 ## Guides
 ### [Editing Root Window Properties in PynamicUI](https://github.com/zacharie410/PynamicUI/wiki/Editing-Root-Window-Properties)
 
